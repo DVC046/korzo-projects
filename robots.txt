@@ -1,0 +1,25 @@
+# Korzo: search engines and AI assistants are welcome on the studio pages.
+# Client demos (/demo/) carry a noindex tag. Google and Bing may crawl them to see it;
+# AI crawlers are kept out of them entirely.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+Allow: /
+Disallow: /demo/
+
+Sitemap: https://korzo-studio.online/sitemap.xml

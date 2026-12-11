@@ -1,0 +1,76 @@
+# Korzo
+
+> Korzo is a small web studio in Subotica, Serbia. It builds websites for local businesses (salons, cafés, restaurants, car services, trades, apartments, clinics) across Vojvodina and Serbia, including Subotica and Novi Sad. Every site is in Serbian, English and Hungarian. The studio builds a free demo site before the owner pays anything; finished sites go live in 7–14 days at fixed, published prices.
+
+## Key facts
+- What we do: Websites for local businesses, in Serbian, English and Hungarian
+- Where we are: Subotica, Serbia · working across Vojvodina and Serbia
+- Prices: Start €190, Biznis €390, Pro from €690
+- Care: From €6 a month (€60 a year)
+- Delivery: 7 days (Start), 14 days (Biznis)
+- Payment: 50% on approval, 50% after 14 days
+- Demo: Free, no obligation
+- Contact: hello@korzo-studio.online
+- Website: https://korzo-studio.online/
+
+## Pages
+- [Serbian (default)](https://korzo-studio.online/): Izrada sajtova za lokalne biznise, Subotica i Novi Sad
+- [English](https://korzo-studio.online/en/): Websites for local businesses in Subotica and Novi Sad, Serbia
+- [Hungarian](https://korzo-studio.online/hu/): Weboldal-készítés helyi vállalkozásoknak, Szabadka és Újvidék
+- [Privacy policy](https://korzo-studio.online/en/privacy/)
+
+## Packages (one-off, EUR)
+- Start: €190 one-off. The one-page site you saw in your demo, with your real details. Includes: 1 page, 3 languages (SR / EN / HU); Perfect on phones; Call, Viber and WhatsApp buttons; Google map and opening hours; Basic SEO and SSL. Live in 7 days.
+- Biznis: €390 one-off. For businesses that want to show more than the basics. Includes: Everything in Start; Up to 5 in-depth sections: services or menu, gallery, about, contact; Contact form; Google Business Profile check; 2 rounds of revisions. Live in 14 days.
+- Pro: from €690 one-off. When the site should work for you. Includes: Everything in Biznis; Booking or enquiry form with e-mail notifications; Or a digital menu/catalogue you update from a simple sheet; Visitor analytics; Extra pages. Timeline agreed together.
+
+## Care and hosting plans
+Every live site is on at least the Hosting plan.
+- Hosting: €6/month or €60/year. Hosting and SSL; Domain renewal (at cost); Monthly backup and uptime checks; Changes by the hour: €20.
+- Osnovno: €12/month or €120/year. Everything in Hosting; Up to 2 small text or price changes a month.
+- Standard: €25/month or €250/year. Everything in Osnovno; Up to 1 hour of changes a month; Google profile posts twice a month; Short monthly report.
+- Rast: €49/month or €490/year. Everything in Standard; 4 designed FB/IG posts a month; Review reply drafts; A new site section every quarter; Priority support.
+
+## How it works
+1. We build a free demo (Day 0): From public information about your business we build a real, working site in three languages.
+2. You take a look, no obligation (Day 1–2): We send you a link. If you don’t like it, we take the demo down and that’s the end of it.
+3. We finish it and go live (By day 7): We add your real photos, prices and details, connect your domain, and the site is live.
+4. We look after it (Every month): Hosting, security and changes when you need them, on the care plan that suits you.
+Payment: 50% when you approve the final version, 50% after the site has been live for 14 days.
+
+## FAQ
+### How much does a website cost?
+Start (a one-page site in three languages) costs €190, Biznis (up to five in-depth sections) €390, and Pro from €690. Care and hosting start at €6 a month. All prices are public and fixed, and the demo is free.
+
+### Is the demo really free? What’s the catch?
+Yes, the demo is free and doesn’t commit you to anything. We build it because it’s easier to decide when you see a finished site than when you read a quote. If you don’t like it, we take it down.
+
+### How long does it take?
+Start goes live within 7 days of receiving your photos and details, Biznis within 14 days. The timeline for Pro depends on the scope.
+
+### Who owns the domain and the website?
+You do. We register the domain in your name and charge it at cost. If you ever leave, the domain and content stay with you.
+
+### What if I don’t want to continue?
+Just tell us. We take the demo down; there are no costs and no contract to cancel.
+
+### How do I pay?
+In two parts: 50% when you approve the final version and 50% after the site has been live for 14 days. We invoice in Serbian dinars at the National Bank of Serbia middle rate.
+
+### Do I have to pay monthly?
+Yes, at least the Hosting plan at €6 a month (or €60 a year). That keeps the site online and secure, the domain renewed on time and regular backups running. Larger plans add changes, Google posts and social media.
+
+### Why three languages?
+Because not all your customers speak the same language. English opens the door to tourists and foreigners, Hungarian to Vojvodina’s large Hungarian community. All three are included in the price.
+
+### Can I change prices or the menu myself?
+With Pro you get a menu or catalogue you update from a simple sheet. Otherwise we make the changes for you, through your care plan or by the hour (€20).
+
+### Do you work outside Subotica?
+Yes. We’re based in Subotica and work for businesses across Vojvodina and Serbia, including Novi Sad. Everything can be done by phone, Viber and e-mail.
+
+### Do you use AI?
+Yes, so we can work faster and keep prices low. Photos in a demo are illustrations; your real site gets your real photos. A person checks every text and every detail.
+
+### Will the website get me onto Google?
+Every site includes basic SEO, and with Biznis we also check your Google Business Profile. Nobody can honestly guarantee Google rankings, but a tidy site and profile are the best foundation.
