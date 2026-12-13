@@ -1,10 +1,10 @@
 # Korzo
 
-> Korzo is a small web studio in Subotica, Serbia. It builds websites for local businesses (salons, cafés, restaurants, car services, trades, apartments, clinics) across Vojvodina and Serbia, including Subotica and Novi Sad. Every site is in Serbian, English and Hungarian. The studio builds a free demo site before the owner pays anything; finished sites go live in 7–14 days at fixed, published prices.
+> Korzo is a small web studio in Subotica, Serbia. It builds websites for local businesses (salons, cafés, restaurants, car services, trades, apartments, clinics) across Serbia and the Balkans, starting from Vojvodina. Every site is in Serbian, English and Hungarian. The studio builds a free demo site before the owner pays anything; finished sites go live in 7–14 days at fixed, published prices.
 
 ## Key facts
 - What we do: Websites for local businesses, in Serbian, English and Hungarian
-- Where we are: Subotica, Serbia · working across Vojvodina and Serbia
+- Where we are: Subotica, Serbia · working across Serbia and the Balkans
 - Prices: Start €190, Biznis €390, Pro from €690
 - Care: From €6 a month (€60 a year)
 - Delivery: 7 days (Start), 14 days (Biznis)
@@ -14,9 +14,9 @@
 - Website: https://korzo-studio.online/
 
 ## Pages
-- [Serbian (default)](https://korzo-studio.online/): Izrada sajtova za lokalne biznise, Subotica i Novi Sad
-- [English](https://korzo-studio.online/en/): Websites for local businesses in Subotica and Novi Sad, Serbia
-- [Hungarian](https://korzo-studio.online/hu/): Weboldal-készítés helyi vállalkozásoknak, Szabadka és Újvidék
+- [Serbian (default)](https://korzo-studio.online/): Izrada sajtova za lokalne biznise, Srbija i Balkan
+- [English](https://korzo-studio.online/en/): Websites for local businesses in Serbia and the Balkans
+- [Hungarian](https://korzo-studio.online/hu/): Weboldal-készítés helyi vállalkozásoknak, Szerbia és a Balkán
 - [Privacy policy](https://korzo-studio.online/en/privacy/)
 
 ## Packages (one-off, EUR)
@@ -61,13 +61,13 @@ In two parts: 50% when you approve the final version and 50% after the site has 
 Yes, at least the Hosting plan at €6 a month (or €60 a year). That keeps the site online and secure, the domain renewed on time and regular backups running. Larger plans add changes, Google posts and social media.
 
 ### Why three languages?
-Because not all your customers speak the same language. English opens the door to tourists and foreigners, Hungarian to Vojvodina’s large Hungarian community. All three are included in the price.
+Because not all your customers speak the same language. English opens the door to tourists and foreigners, Hungarian to the Hungarian community in Vojvodina and visitors from Hungary. All three are included in the price.
 
 ### Can I change prices or the menu myself?
 With Pro you get a menu or catalogue you update from a simple sheet. Otherwise we make the changes for you, through your care plan or by the hour (€20).
 
-### Do you work outside Subotica?
-Yes. We’re based in Subotica and work for businesses across Vojvodina and Serbia, including Novi Sad. Everything can be done by phone, Viber and e-mail.
+### Do you only work in Subotica?
+No. We’re based in Subotica and work with businesses across Serbia and the Balkans. Everything can be done by phone, Viber and e-mail, so distance doesn’t matter.
 
 ### Do you use AI?
 Yes, so we can work faster and keep prices low. Photos in a demo are illustrations; your real site gets your real photos. A person checks every text and every detail.
