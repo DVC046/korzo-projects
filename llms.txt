@@ -19,6 +19,11 @@
 - [Hungarian](https://korzo-studio.online/hu/): Weboldal-készítés helyi vállalkozásoknak, Szerbia és a Balkán
 - [Privacy policy](https://korzo-studio.online/en/privacy/)
 
+## Full plain-text copy of the site (all sections, prices, comparison, Q&A)
+- [English](https://korzo-studio.online/llms-full.txt)
+- [Serbian](https://korzo-studio.online/llms-full-sr.txt)
+- [Hungarian](https://korzo-studio.online/llms-full-hu.txt)
+
 ## Packages (one-off, EUR)
 - Start: €190 one-off. The one-page site you saw in your demo, with your real details. Includes: 1 page, 3 languages (SR / EN / HU); Perfect on phones; Call, Viber and WhatsApp buttons; Google map and opening hours; Basic SEO and SSL. Live in 7 days.
 - Biznis: €390 one-off. For businesses that want to show more than the basics. Includes: Everything in Start; Up to 5 in-depth sections: services or menu, gallery, about, contact; Contact form; Google Business Profile check; 2 rounds of revisions. Live in 14 days.
